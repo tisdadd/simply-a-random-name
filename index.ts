@@ -1,1 +1,1 @@
-export default 'Nina Howe'
+export default 'Clark Kub'
