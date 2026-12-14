@@ -1,1 +1,1 @@
-export default 'Dominick Wiza'
+export default 'Miss Vera Kulas'
