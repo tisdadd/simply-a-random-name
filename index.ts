@@ -1,1 +1,1 @@
-export default 'Celia Bahringer DDS'
+export default 'Dominick Wiza'
