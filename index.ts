@@ -1,1 +1,1 @@
-export default 'Lorene Parker'
+export default 'Joy Collier'
