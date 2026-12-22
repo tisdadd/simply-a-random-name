@@ -1,1 +1,1 @@
-export default 'Miss Samantha Wehner'
+export default 'Gregg Daniel'
