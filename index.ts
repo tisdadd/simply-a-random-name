@@ -1,1 +1,1 @@
-export default 'Janice Bruen'
+export default 'Tina Rippin'
